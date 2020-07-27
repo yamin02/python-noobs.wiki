@@ -1,0 +1,1 @@
+Python is love until  you import sympy
