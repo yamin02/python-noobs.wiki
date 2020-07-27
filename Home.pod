@@ -1,0 +1,7 @@
+Welcome to the python-noobs 
+<br>
+<br>
+<b> 1. Engineering python  </b>
+<br>
+<b> 2. Learn Python for geo-gebra scripting </b>
+
